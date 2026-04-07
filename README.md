@@ -1,16 +1,18 @@
-## Hi there 👋
+## Olá, eu sou Nicholas
 
-<!--
-**nicholasdeway/nicholasdeway** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Email](https://img.shields.io/badge/Outlook-nicholasdeway@hotmail.com-00b37e?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:nicholasdeway@hotmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nicholas%20Deway-00b37e?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicholasdeway)
 
-Here are some ideas to get you started:
+💻 Desenvolvedor Full Stack  
+🚀 Focado em C#, ASP.NET Core, TypeScript, React/Next.js e Cloud (AWS & Azure)  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Sobre mim
+
+Sou desenvolvedor Full Stack com foco em C#, ASP.NET Core, React/Next.js e TypeScript.  
+Tenho experiência no desenvolvimento de aplicações web escaláveis, APIs RESTful e arquitetura baseada em microsserviços.
+
+Trabalho com padrões como MVC e Vertical Slice Architecture, buscando sempre criar sistemas organizados, escaláveis e de fácil manutenção.
+
+Atualmente, estou desenvolvendo projetos próprios para evoluir minhas habilidades e construir soluções com foco em performance e boas práticas.
