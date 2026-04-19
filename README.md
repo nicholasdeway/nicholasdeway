@@ -4,8 +4,8 @@
 [![Email](https://img.shields.io/badge/Outlook-nicholasdeway@hotmail.com-00b37e?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:nicholasdeway@hotmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nicholas%20Deway-00b37e?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicholasdeway)
 
-💻 Desenvolvedor Full Stack  
-🚀 Focado em C#, ASP.NET Core, TypeScript, React/Next.js e Cloud (AWS & Azure)  
+💻 Desenvolvedor Full Stack .NET
+🚀 Focado em .NET, C#, ASP.NET Core, TypeScript, React/Next.js e Cloud (AWS & Azure)  
 
 ---
 
